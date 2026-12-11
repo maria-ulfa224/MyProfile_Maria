@@ -98,3 +98,27 @@ ul{
 .ext-link:hover{
     text-decoration: underline;
 }
+#home img {
+    float: left;
+    width: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+#home h3 {
+    font-size: 20px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+#home p {
+    font-size: 15px;
+    margin: 3px 0;
+}
+
+#home::after {
+    content: "";
+    display: block;
+    clear: both;
+}
