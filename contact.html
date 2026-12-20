@@ -20,11 +20,12 @@
     <section>
         <h2>Contact Me</h2>
         <p>Please fill in the form below to send a message or inquiry.</p>
-        <form action="#" method="post">
+
+        <form id="contactForm" action="#" method="post">
              <label for="fullname">Full Name:</label>
-             <input type="text" id="fullname" name="fullname" placeholder="Maria Ulfa Binti Seleman" required>
+             <input type="text" id="fullname" name="fullname" placeholder=" Name" required>
              <label for="email">Email:</label>
-             <input type="email" id="email" name="email" placeholder="mar220406@gmail.com" required>
+             <input type="email" id="email" name="email" placeholder=" Email" required>
              <label for="phone">Phone Number</label>
              <input type="tel" id="phone" name="phone" placeholder="012-3456789">
 
@@ -41,6 +42,11 @@ here..." required></textarea>
 
     <button type="submit" class="btn-submit">Send Message</button>
     <button type="reset" class="btn-reset">Clear Form</button>
+
+    <!-- Confirmation or error message will appear here -->
+     <div id="formMessage" role="status"></div>
+     </section>
+
     </form>
     </section>
     <!-- 3. DIRECT CONTACT SECTION -->
@@ -56,7 +62,9 @@ here..." required></textarea>
     </section>
     <!-- 4. FOOTER -->
     <footer>
-        <p>&copy; 2026 Maria Ulfa Binti Seleman. All rights reserved.</p>
+        <p>&copy; 2026 Maria Ulfa . All rights reserved.</p>
     </footer>
+     <!-- Link to External JavaScript -->
+    <script src="script.js"></script>
 </body>
 </html>
